@@ -4,7 +4,7 @@ cask "sidetuck" do
 
   url "https://github.com/andreedyson/sidetuck/releases/download/v#{version}/Sidetuck-v#{version}-macos-arm64.zip"
   name "Sidetuck"
-  desc "Native macOS to-do drawer that tucks cleanly into your screen edge"
+  desc "Native to-do drawer that tucks cleanly into your screen edge"
   homepage "https://github.com/andreedyson/sidetuck"
 
   depends_on arch: :arm64
