@@ -8,7 +8,7 @@ cask "pinsnap" do
   homepage "https://github.com/andreedyson/pinsnap"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "PinSnap.app"
 

@@ -8,7 +8,7 @@ cask "stash" do
   homepage "https://github.com/andreedyson/stash"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Stash.app"
 

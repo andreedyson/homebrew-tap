@@ -9,6 +9,8 @@ brew tap andreedyson/tap
 brew install --cask quotabar sidetuck pinsnap stash
 ```
 
+> On Homebrew 7+, trust the tap once if prompted: `brew trust andreedyson/tap`.
+
 Or install any app directly without tapping first:
 
 ```bash
