@@ -1,6 +1,6 @@
 cask "sidetuck" do
-  version "1.1.0"
-  sha256 "9b8c60e9e7fa596f2063fd67f10f311ba0357c547c4b80072d1df5acd8664be1"
+  version "1.1.1"
+  sha256 "15bd160b398461a71656dcbdca01cb8272a7937b62de5b68fe2c26c3e2881633"
 
   url "https://github.com/andreedyson/sidetuck/releases/download/v#{version}/Sidetuck-v#{version}-macos-arm64.zip"
   name "Sidetuck"
